@@ -1,0 +1,2779 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Minhas Finanças ✨</title>
+    <meta name="theme-color" content="#E11D48">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Finanças">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <link rel="icon" type="image/png" href="data:image/png;base64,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">
+    <link rel="apple-touch-icon" href="data:image/png;base64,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">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --rose-50: #FFF5F7;
+            --rose-100: #FFE4E8;
+            --rose-200: #FECDD6;
+            --rose-400: #FB7185;
+            --rose-500: #F43F5E;
+            --rose-600: #E11D48;
+            --lavender-50: #F5F3FF;
+            --lavender-100: #EDE9FE;
+            --lavender-400: #A78BFA;
+            --lavender-600: #7C3AED;
+            --sage-50: #F0FDF4;
+            --sage-500: #10B981;
+            --amber-50: #FFFBEB;
+            --amber-500: #F59E0B;
+            --card-shadow: 0 4px 20px -2px rgba(244, 63, 94, 0.08), 0 2px 6px -1px rgba(0, 0, 0, 0.03);
+            --card-shadow-hover: 0 10px 25px -4px rgba(244, 63, 94, 0.15);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(180deg, #FFF0F3 0%, #FFF8F9 250px, #FAFAF9 100%);
+            color: #334155;
+            min-height: 100vh;
+            padding-bottom: 90px;
+            overflow-x: hidden;
+        }
+
+        .serif {
+            font-family: 'Playfair Display', Georgia, serif;
+        }
+
+        .app-container {
+            max-width: 460px;
+            margin: 0 auto;
+            padding: 16px 14px;
+        }
+
+        /* HEADER */
+        .app-header {
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(254, 205, 214, 0.6);
+            position: sticky;
+            top: 0;
+            z-index: 40;
+            padding: 12px 16px;
+        }
+
+        .header-content {
+            max-width: 460px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .header-title-box {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .header-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #FDA4AF 0%, #F43F5E 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            box-shadow: 0 3px 10px rgba(244, 63, 94, 0.25);
+        }
+
+        .header-title {
+            font-size: 17px;
+            font-weight: 800;
+            color: #1E293B;
+            letter-spacing: -0.3px;
+        }
+
+        .header-subtitle {
+            font-size: 11px;
+            font-weight: 600;
+            color: #FB7185;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .btn-icon-soft {
+            width: 36px;
+            height: 36px;
+            border-radius: 12px;
+            border: 1px solid rgba(254, 205, 214, 0.7);
+            background: #FFFFFF;
+            color: #F43F5E;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-size: 15px;
+        }
+
+        .btn-icon-soft:active {
+            transform: scale(0.92);
+            background: var(--rose-50);
+        }
+
+        /* NAVIGATION TABS */
+        .nav-tabs {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 6px;
+            background: #FFFFFF;
+            padding: 4px;
+            border-radius: 16px;
+            border: 1px solid rgba(254, 205, 214, 0.5);
+            margin-bottom: 16px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+        }
+
+        .nav-tab-btn {
+            border: none;
+            background: transparent;
+            padding: 8px 4px;
+            border-radius: 12px;
+            font-size: 11px;
+            font-weight: 700;
+            color: #64748B;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 3px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .nav-tab-btn span.tab-icon {
+            font-size: 16px;
+        }
+
+        .nav-tab-btn.active {
+            background: linear-gradient(135deg, #FFF0F3 0%, #FFE4E8 100%);
+            color: #E11D48;
+            box-shadow: 0 2px 6px rgba(244, 63, 94, 0.12);
+        }
+
+        /* CARDS */
+        .card {
+            background: #FFFFFF;
+            border-radius: 20px;
+            padding: 18px 16px;
+            border: 1px solid rgba(254, 205, 214, 0.5);
+            box-shadow: var(--card-shadow);
+            margin-bottom: 14px;
+            position: relative;
+        }
+
+        /* WEEK SELECTOR */
+        .week-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #FFFFFF;
+            border-radius: 18px;
+            padding: 10px 14px;
+            border: 1px solid rgba(254, 205, 214, 0.5);
+            margin-bottom: 14px;
+            box-shadow: var(--card-shadow);
+        }
+
+        .week-nav-btn {
+            width: 34px;
+            height: 34px;
+            border-radius: 12px;
+            border: 1px solid rgba(254, 205, 214, 0.6);
+            background: var(--rose-50);
+            color: #F43F5E;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 16px;
+            transition: all 0.2s;
+        }
+
+        .week-nav-btn:active {
+            transform: scale(0.9);
+        }
+
+        .week-info {
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .week-dates {
+            font-size: 13px;
+            font-weight: 800;
+            color: #1E293B;
+        }
+
+        .week-tag {
+            display: inline-block;
+            font-size: 10px;
+            font-weight: 700;
+            background: #FFE4E8;
+            color: #E11D48;
+            padding: 2px 8px;
+            border-radius: 20px;
+            margin-top: 2px;
+        }
+
+        /* BUDGET HIGHLIGHT CARD */
+        .budget-hero {
+            background: linear-gradient(135deg, #FFF1F4 0%, #FFFFFF 50%, #FAF5FF 100%);
+            border: 1px solid #FECDD6;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .budget-hero::after {
+            content: "🌸";
+            position: absolute;
+            right: -10px;
+            bottom: -15px;
+            font-size: 90px;
+            opacity: 0.08;
+            pointer-events: none;
+        }
+
+        .budget-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 12px;
+        }
+
+        .budget-title {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #881337;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .budget-values-box {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+
+        .spent-val {
+            font-size: 26px;
+            font-weight: 800;
+            color: #1E293B;
+            letter-spacing: -0.5px;
+        }
+
+        .target-val {
+            font-size: 13px;
+            font-weight: 600;
+            color: #94A3B8;
+        }
+
+        /* PROGRESS BARS */
+        .progress-track {
+            height: 10px;
+            border-radius: 10px;
+            background: #F1F5F9;
+            overflow: hidden;
+            position: relative;
+            margin-bottom: 12px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            border-radius: 10px;
+            background: linear-gradient(90deg, #FB7185 0%, #F43F5E 100%);
+            transition: width 0.4s ease;
+        }
+
+        .progress-fill.warning {
+            background: linear-gradient(90deg, #F59E0B 0%, #EA580C 100%);
+        }
+
+        .progress-fill.over {
+            background: linear-gradient(90deg, #EF4444 0%, #B91C1C 100%);
+        }
+
+        .status-pill {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 8px 12px;
+            border-radius: 14px;
+            font-size: 12px;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .status-pill.good {
+            background: #ECFDF5;
+            color: #065F46;
+            border: 1px solid #A7F3D0;
+        }
+
+        .status-pill.over {
+            background: #FEF2F2;
+            color: #991B1B;
+            border: 1px solid #FECACA;
+        }
+
+        /* SPLIT METAS (MANTIMENTOS vs GERAIS) */
+        .submetas-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+
+        .submeta-card {
+            background: #FFFFFF;
+            border-radius: 18px;
+            padding: 12px;
+            border: 1px solid rgba(254, 205, 214, 0.5);
+            box-shadow: var(--card-shadow);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .submeta-card.mantimentos {
+            border-left: 4px solid #FB7185;
+        }
+
+        .submeta-card.gerais {
+            border-left: 4px solid #A78BFA;
+        }
+
+        .submeta-title {
+            font-size: 11px;
+            font-weight: 700;
+            color: #475569;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            margin-bottom: 4px;
+        }
+
+        .submeta-spent {
+            font-size: 17px;
+            font-weight: 800;
+            color: #1E293B;
+            letter-spacing: -0.3px;
+        }
+
+        .submeta-meta {
+            font-size: 10px;
+            font-weight: 600;
+            color: #94A3B8;
+            margin-bottom: 6px;
+        }
+
+        .submeta-bar {
+            height: 6px;
+            border-radius: 6px;
+            background: #F1F5F9;
+            overflow: hidden;
+            margin-bottom: 6px;
+        }
+
+        .submeta-bar-fill {
+            height: 100%;
+            border-radius: 6px;
+            transition: width 0.3s ease;
+        }
+
+        .submeta-balance {
+            font-size: 10.5px;
+            font-weight: 700;
+        }
+
+        /* DIAS DA SEMANA (DIÁRIO) */
+        .section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 18px 0 10px;
+            padding: 0 4px;
+        }
+
+        .section-title {
+            font-size: 14px;
+            font-weight: 800;
+            color: #1E293B;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .day-accordion {
+            background: #FFFFFF;
+            border-radius: 18px;
+            border: 1px solid rgba(254, 205, 214, 0.5);
+            box-shadow: var(--card-shadow);
+            margin-bottom: 10px;
+            overflow: hidden;
+            transition: all 0.25s ease;
+        }
+
+        .day-accordion.today {
+            border: 1.5px solid #FB7185;
+            box-shadow: 0 4px 18px rgba(244, 63, 94, 0.14);
+        }
+
+        .day-header {
+            padding: 12px 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+            user-select: none;
+            background: #FFFFFF;
+        }
+
+        .day-header:active {
+            background: var(--rose-50);
+        }
+
+        .day-info {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .day-circle {
+            width: 36px;
+            height: 36px;
+            border-radius: 12px;
+            background: var(--rose-50);
+            color: #E11D48;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            border: 1px solid rgba(254, 205, 214, 0.7);
+        }
+
+        .day-circle.today-circle {
+            background: linear-gradient(135deg, #FDA4AF 0%, #F43F5E 100%);
+            color: #FFFFFF;
+            border: none;
+            box-shadow: 0 3px 8px rgba(244, 63, 94, 0.3);
+        }
+
+        .day-circle-dow {
+            font-size: 9px;
+            text-transform: uppercase;
+            line-height: 1;
+        }
+
+        .day-circle-num {
+            font-size: 14px;
+            line-height: 1.1;
+        }
+
+        .day-name {
+            font-size: 13px;
+            font-weight: 700;
+            color: #1E293B;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .today-badge {
+            font-size: 9px;
+            font-weight: 800;
+            background: #FFE4E8;
+            color: #E11D48;
+            padding: 2px 6px;
+            border-radius: 10px;
+        }
+
+        .day-meta-text {
+            font-size: 11px;
+            color: #94A3B8;
+            font-weight: 500;
+        }
+
+        .day-total-box {
+            text-align: right;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .day-total-amt {
+            font-size: 14px;
+            font-weight: 800;
+            color: #1E293B;
+        }
+
+        .day-chevron {
+            font-size: 12px;
+            color: #CBD5E1;
+            transition: transform 0.25s ease;
+        }
+
+        .day-accordion.open .day-chevron {
+            transform: rotate(180deg);
+            color: #F43F5E;
+        }
+
+        .day-body {
+            display: none;
+            padding: 0 14px 14px;
+            border-top: 1px dashed rgba(254, 205, 214, 0.6);
+            background: #FFFAF9;
+        }
+
+        .day-accordion.open .day-body {
+            display: block;
+        }
+
+        /* GASTO ITEM NA LISTA */
+        .expense-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(241, 245, 249, 0.9);
+        }
+
+        .expense-item:last-child {
+            border-bottom: none;
+        }
+
+        .expense-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .expense-cat-badge {
+            width: 32px;
+            height: 32px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 15px;
+            background: #FFFFFF;
+            border: 1px solid rgba(226, 232, 240, 0.8);
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+        }
+
+        .expense-details {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .expense-desc {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #334155;
+        }
+
+        .expense-sub {
+            font-size: 10px;
+            color: #94A3B8;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .badge-cartao {
+            background: #EDE9FE;
+            color: #6D28D9;
+            padding: 1px 5px;
+            border-radius: 6px;
+            font-size: 9px;
+            font-weight: 700;
+        }
+
+        .expense-right {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .expense-val {
+            font-size: 13.5px;
+            font-weight: 800;
+            color: #E11D48;
+        }
+
+        .btn-delete-expense {
+            border: none;
+            background: transparent;
+            color: #CBD5E1;
+            padding: 4px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 13px;
+        }
+
+        .btn-delete-expense:hover, .btn-delete-expense:active {
+            color: #EF4444;
+        }
+
+        .empty-day-msg {
+            text-align: center;
+            padding: 16px 0 8px;
+            color: #94A3B8;
+            font-size: 11.5px;
+            font-weight: 500;
+        }
+
+        .btn-add-to-day {
+            width: 100%;
+            margin-top: 8px;
+            padding: 8px;
+            border-radius: 12px;
+            border: 1px dashed #FECDD6;
+            background: #FFFFFF;
+            color: #E11D48;
+            font-size: 11px;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            transition: all 0.2s;
+        }
+
+        .btn-add-to-day:active {
+            background: var(--rose-50);
+            transform: scale(0.98);
+        }
+
+        /* CARTÃO DE CRÉDITO VIEW */
+        .credit-card-banner {
+            background: linear-gradient(135deg, #1E1B4B 0%, #312E81 50%, #4C1D95 100%);
+            border-radius: 22px;
+            padding: 20px;
+            color: #FFFFFF;
+            box-shadow: 0 10px 25px -5px rgba(76, 29, 149, 0.35);
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 16px;
+        }
+
+        .credit-card-banner::before {
+            content: "";
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 150px;
+            height: 150px;
+            background: radial-gradient(circle, rgba(244, 63, 94, 0.3) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .credit-card-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 22px;
+        }
+
+        .credit-card-chip {
+            width: 38px;
+            height: 28px;
+            background: linear-gradient(135deg, #FDE68A 0%, #D97706 100%);
+            border-radius: 6px;
+            box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.5);
+        }
+
+        .credit-card-limit-box {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 14px;
+        }
+
+        .credit-spent-label {
+            font-size: 11px;
+            color: #C7D2FE;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .credit-spent-value {
+            font-size: 26px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+
+        .credit-limit-info {
+            text-align: right;
+            font-size: 11px;
+            color: #E0E7FF;
+        }
+
+        .credit-progress-track {
+            height: 8px;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.2);
+            overflow: hidden;
+            margin-bottom: 12px;
+        }
+
+        .credit-progress-fill {
+            height: 100%;
+            border-radius: 8px;
+            background: linear-gradient(90deg, #34D399 0%, #F43F5E 100%);
+            transition: width 0.4s ease;
+        }
+
+        .credit-status-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 600;
+            backdrop-filter: blur(4px);
+        }
+
+        /* FAB (FLOAT BUTTON) */
+        .fab-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #FB7185 0%, #E11D48 100%);
+            color: #FFFFFF;
+            border: none;
+            box-shadow: 0 8px 24px rgba(225, 29, 72, 0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            cursor: pointer;
+            z-index: 50;
+            transition: all 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .fab-btn:active {
+            transform: scale(0.9) rotate(90deg);
+        }
+
+        /* MODAL */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(4px);
+            z-index: 100;
+            display: none;
+            align-items: flex-end;
+            justify-content: center;
+            padding: 0;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+            animation: fadeIn 0.2s ease;
+        }
+
+        .modal-sheet {
+            background: #FFFFFF;
+            width: 100%;
+            max-width: 480px;
+            border-radius: 28px 28px 0 0;
+            padding: 22px 20px 32px;
+            box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.2);
+            animation: slideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(100%); }
+            to { transform: translateY(0); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .modal-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 18px;
+        }
+
+        .modal-title {
+            font-size: 17px;
+            font-weight: 800;
+            color: #1E293B;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .modal-close-btn {
+            border: none;
+            background: #F1F5F9;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            color: #64748B;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        /* FORM ELEMENTS */
+        .form-group {
+            margin-bottom: 14px;
+        }
+
+        .form-label {
+            font-size: 11px;
+            font-weight: 700;
+            color: #64748B;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        .input-text {
+            width: 100%;
+            padding: 12px 14px;
+            border-radius: 14px;
+            border: 1.5px solid #E2E8F0;
+            font-size: 14px;
+            font-weight: 600;
+            font-family: inherit;
+            color: #1E293B;
+            outline: none;
+            transition: all 0.2s;
+            background: #FFFFFF;
+        }
+
+        .input-text:focus {
+            border-color: #FB7185;
+            box-shadow: 0 0 0 3px rgba(251, 113, 133, 0.15);
+        }
+
+        .amount-input-box {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .amount-prefix {
+            position: absolute;
+            left: 14px;
+            font-size: 20px;
+            font-weight: 800;
+            color: #E11D48;
+        }
+
+        .input-amount {
+            width: 100%;
+            padding: 14px 14px 14px 48px;
+            border-radius: 16px;
+            border: 2px solid #FECDD6;
+            font-size: 24px;
+            font-weight: 800;
+            color: #E11D48;
+            outline: none;
+            background: var(--rose-50);
+            letter-spacing: -0.5px;
+        }
+
+        .input-amount:focus {
+            border-color: #F43F5E;
+            box-shadow: 0 0 0 4px rgba(244, 63, 94, 0.15);
+        }
+
+        /* CATEGORY CHIPS */
+        .category-chips-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+            max-height: 180px;
+            overflow-y: auto;
+            padding: 2px;
+        }
+
+        .cat-chip {
+            border: 1.5px solid #E2E8F0;
+            background: #FFFFFF;
+            padding: 8px 6px;
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            font-size: 11px;
+            font-weight: 700;
+            color: #475569;
+            text-align: center;
+        }
+
+        .cat-chip .chip-icon {
+            font-size: 20px;
+        }
+
+        .cat-chip.selected {
+            border-color: #F43F5E;
+            background: #FFF1F4;
+            color: #E11D48;
+            box-shadow: 0 2px 8px rgba(244, 63, 94, 0.15);
+        }
+
+        /* PAYMENT TOGGLE */
+        .payment-toggle {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            background: #F1F5F9;
+            padding: 4px;
+            border-radius: 14px;
+        }
+
+        .pay-option {
+            border: none;
+            background: transparent;
+            padding: 10px;
+            border-radius: 10px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #64748B;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            transition: all 0.2s;
+        }
+
+        .pay-option.active {
+            background: #FFFFFF;
+            color: #1E293B;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .pay-option.active.card-type {
+            color: #6D28D9;
+        }
+
+        .btn-submit-action {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 16px;
+            background: linear-gradient(135deg, #FB7185 0%, #E11D48 100%);
+            color: #FFFFFF;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(225, 29, 72, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 14px;
+            transition: all 0.2s;
+        }
+
+        .btn-submit-action:active {
+            transform: scale(0.98);
+        }
+
+        /* MONTHLY VIEW */
+        .month-stat-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+
+        .month-stat-card {
+            background: #FFFFFF;
+            border-radius: 16px;
+            padding: 14px;
+            border: 1px solid rgba(254, 205, 214, 0.5);
+            box-shadow: var(--card-shadow);
+        }
+
+        .month-stat-val {
+            font-size: 20px;
+            font-weight: 800;
+            color: #1E293B;
+            margin-top: 4px;
+        }
+
+        .cat-bar-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+
+        .cat-bar-name {
+            font-size: 12px;
+            font-weight: 700;
+            color: #334155;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            min-width: 120px;
+        }
+
+        .cat-bar-container {
+            flex: 1;
+            margin: 0 10px;
+            height: 7px;
+            border-radius: 6px;
+            background: #F1F5F9;
+            overflow: hidden;
+        }
+
+        .cat-bar-fill {
+            height: 100%;
+            border-radius: 6px;
+            background: #FB7185;
+        }
+
+        .cat-bar-val {
+            font-size: 12px;
+            font-weight: 800;
+            color: #1E293B;
+            min-width: 60px;
+            text-align: right;
+        }
+
+        /* WHATSAPP & SHARE BUTTON */
+        .btn-whatsapp-share {
+            width: 100%;
+            background: #25D366;
+            color: #FFFFFF;
+            border: none;
+            padding: 12px;
+            border-radius: 14px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.25);
+            margin-top: 10px;
+            text-decoration: none;
+        }
+
+        .btn-whatsapp-share:active {
+            transform: scale(0.98);
+        }
+
+        /* SETTINGS & BACKUP */
+        .settings-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid #F1F5F9;
+        }
+
+        .settings-label {
+            font-size: 13px;
+            font-weight: 700;
+            color: #334155;
+        }
+
+        .settings-desc {
+            font-size: 11px;
+            color: #94A3B8;
+        }
+
+        .settings-input {
+            width: 110px;
+            padding: 8px;
+            border-radius: 10px;
+            border: 1.5px solid #FECDD6;
+            text-align: right;
+            font-weight: 800;
+            font-size: 13px;
+            color: #E11D48;
+            background: #FFF5F7;
+        }
+
+        /* TOAST */
+        .toast-msg {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%) translateY(-100px);
+            background: #1E293B;
+            color: #FFFFFF;
+            padding: 10px 18px;
+            border-radius: 30px;
+            font-size: 12.5px;
+            font-weight: 700;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            z-index: 200;
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .toast-msg.show {
+            transform: translateX(-50%) translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="toast-msg">✨ Gasto salvo com sucesso!</div>
+
+    <!-- CABEÇALHO -->
+    <header class="app-header">
+        <div class="header-content">
+            <div class="header-title-box">
+                <div class="header-avatar">🌸</div>
+                <div>
+                    <h1 class="header-title serif">Minhas Finanças</h1>
+                    <div id="header-hoje" class="header-subtitle">
+                        <span>💕</span> <span id="label-data-hoje">Hoje</span>
+                    </div>
+                </div>
+            </div>
+
+            <div style="display: flex; gap: 6px;">
+                <button onclick="abrirModalAjusteMetas()" class="btn-icon-soft" title="Ajustar Metas">
+                    ⚙️
+                </button>
+                <button onclick="abrirModalAjuda()" class="btn-icon-soft" title="Usar no Celular">
+                    📱
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- CONTAINER PRINCIPAL -->
+    <div class="app-container">
+
+        <!-- NAVEGAÇÃO DE TELAS (ABAS) -->
+        <nav class="nav-tabs">
+            <button class="nav-tab-btn active" onclick="trocarAba('semana')">
+                <span class="tab-icon">📅</span>
+                <span>Semana</span>
+            </button>
+            <button class="nav-tab-btn" onclick="trocarAba('mes')">
+                <span class="tab-icon">📊</span>
+                <span>Mês</span>
+            </button>
+            <button class="nav-tab-btn" onclick="trocarAba('cartao')">
+                <span class="tab-icon">💳</span>
+                <span>Cartão</span>
+            </button>
+            <button class="nav-tab-btn" onclick="trocarAba('categorias')">
+                <span class="tab-icon">🏷️</span>
+                <span>Categorias</span>
+            </button>
+        </nav>
+
+        <!-- ============================================== -->
+        <!-- ABA 1: DIÁRIO DA SEMANA (VISÃO PRINCIPAL)     -->
+        <!-- ============================================== -->
+        <section id="view-semana">
+            
+            <!-- SELETOR DE SEMANAS -->
+            <div class="week-bar">
+                <button class="week-nav-btn" onclick="mudarSemana(-1)">‹</button>
+                <div class="week-info" onclick="voltarSemanaAtual()">
+                    <div id="label-semana-periodo" class="week-dates">02 Nov - 08 Nov</div>
+                    <span id="badge-semana-atual" class="week-tag">Semana Atual ✨</span>
+                </div>
+                <button class="week-nav-btn" onclick="mudarSemana(1)">›</button>
+            </div>
+
+            <!-- CARD DESTAQUE: META DA SEMANA (R$ 900) -->
+            <div class="card budget-hero">
+                <div class="budget-header">
+                    <span class="budget-title">🎯 Meta da Semana</span>
+                    <button onclick="abrirModalAjusteMetas()" style="background:transparent; border:none; color:#E11D48; font-size:11px; font-weight:700; cursor:pointer;">
+                        Ajustar R$
+                    </button>
+                </div>
+
+                <div class="budget-values-box">
+                    <div>
+                        <div class="spent-val" id="semana-total-gasto">R$ 0,00</div>
+                        <div style="font-size:11px; color:#64748B; font-weight:600;">gasto nesta semana</div>
+                    </div>
+                    <div style="text-align: right;">
+                        <div class="target-val" id="semana-meta-total">Meta: R$ 900,00</div>
+                        <div style="font-size:11.5px; font-weight:800; color:#E11D48;" id="semana-porcentagem">0%</div>
+                    </div>
+                </div>
+
+                <!-- Barra de Progresso Total -->
+                <div class="progress-track">
+                    <div id="semana-barra-progresso" class="progress-fill" style="width: 0%;"></div>
+                </div>
+
+                <!-- Aviso de Saldo / Sobra para próxima semana -->
+                <div id="semana-status-pill" class="status-pill good">
+                    ✨ Você ainda tem R$ 900,00 disponíveis para esta semana!
+                </div>
+            </div>
+
+            <!-- SUB-METAS: MANTIMENTOS (650) vs GERAIS (250) -->
+            <div class="submetas-grid">
+                
+                <!-- MANTIMENTOS -->
+                <div class="submeta-card mantimentos">
+                    <div>
+                        <div class="submeta-title">🛒 Mantimentos</div>
+                        <div class="submeta-spent" id="mant-gasto">R$ 0,00</div>
+                        <div class="submeta-meta" id="mant-meta-label">Meta: R$ 650,00</div>
+                    </div>
+                    <div>
+                        <div class="submeta-bar">
+                            <div id="mant-barra" class="submeta-bar-fill" style="width: 0%; background: #FB7185;"></div>
+                        </div>
+                        <div class="submeta-balance" id="mant-saldo" style="color: #065F46;">Resta R$ 650,00</div>
+                    </div>
+                </div>
+
+                <!-- GERAIS -->
+                <div class="submeta-card gerais">
+                    <div>
+                        <div class="submeta-title">🌸 Gastos Gerais</div>
+                        <div class="submeta-spent" id="gerais-gasto">R$ 0,00</div>
+                        <div class="submeta-meta" id="gerais-meta-label">Meta: R$ 250,00</div>
+                    </div>
+                    <div>
+                        <div class="submeta-bar">
+                            <div id="gerais-barra" class="submeta-bar-fill" style="width: 0%; background: #A78BFA;"></div>
+                        </div>
+                        <div class="submeta-balance" id="gerais-saldo" style="color: #065F46;">Resta R$ 250,00</div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- DIÁRIO DA SEMANA (SEGUNDA A DOMINGO) -->
+            <div class="section-header">
+                <span class="section-title">📝 Diário por Dia</span>
+                <span style="font-size:11px; color:#94A3B8; font-weight:600;">Toque no dia para ver</span>
+            </div>
+
+            <div id="container-dias-semana">
+                <!-- Preenchido via JavaScript dinamicamente (Seg a Dom) -->
+            </div>
+
+            <!-- COMPARTILHAR NO WHATSAPP -->
+            <button onclick="compartilharWhatsApp()" class="btn-whatsapp-share">
+                <span>💬</span> Enviar Resumo da Semana no WhatsApp
+            </button>
+
+        </section>
+
+        <!-- ============================================== -->
+        <!-- ABA 2: VISÃO DO MÊS                           -->
+        <!-- ============================================== -->
+        <section id="view-mes" style="display: none;">
+            
+            <div class="card">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+                    <span class="budget-title">🗓️ Resumo do Mês</span>
+                    <select id="select-mes-ano" onchange="mudarMesFiltro(this.value)" class="input-text" style="width:auto; padding:6px 10px; font-size:12px;">
+                        <!-- Options via JS -->
+                    </select>
+                </div>
+
+                <div class="month-stat-grid">
+                    <div class="month-stat-card">
+                        <div style="font-size:11px; font-weight:700; color:#64748B;">TOTAL GASTO</div>
+                        <div class="month-stat-val" id="mes-total-gasto" style="color:#E11D48;">R$ 0,00</div>
+                        <div style="font-size:10px; color:#94A3B8; margin-top:2px;" id="mes-qtd-lancamentos">0 lançamentos</div>
+                    </div>
+                    <div class="month-stat-card">
+                        <div style="font-size:11px; font-weight:700; color:#64748B;">NO CARTÃO</div>
+                        <div class="month-stat-val" id="mes-cartao-gasto" style="color:#6D28D9;">R$ 0,00</div>
+                        <div style="font-size:10px; color:#94A3B8; margin-top:2px;">Fatura do mês</div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 16px;">
+                    <div style="font-size:12px; font-weight:800; color:#1E293B; margin-bottom:10px;">
+                        🌸 Gastos por Categoria
+                    </div>
+                    <div id="mes-ranking-categorias">
+                        <!-- Linhas com barras das categorias -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- RESUMO SEMANA A SEMANA DO MÊS -->
+            <div class="card">
+                <div style="font-size:12px; font-weight:800; color:#1E293B; margin-bottom:10px;">
+                    📅 Semanas deste Mês
+                </div>
+                <div id="mes-lista-semanas" style="display:flex; flex-direction:column; gap:8px;">
+                    <!-- Preenchido via JS -->
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ============================================== -->
+        <!-- ABA 3: CARTÃO PESSOAL (LIMITE R$ 400)         -->
+        <!-- ============================================== -->
+        <section id="view-cartao" style="display: none;">
+            
+            <!-- BANNER CARTÃO ELEGANTE -->
+            <div class="credit-card-banner">
+                <div class="credit-card-top">
+                    <div class="credit-card-chip"></div>
+                    <div style="font-size: 11px; font-weight: 800; letter-spacing: 1px; color:#FDE68A;">
+                        ✨ CARTÃO PESSOAL
+                    </div>
+                </div>
+
+                <div class="credit-card-limit-box">
+                    <div>
+                        <div class="credit-spent-label">Gasto no Mês</div>
+                        <div class="credit-spent-value" id="cartao-fatura-atual">R$ 0,00</div>
+                    </div>
+                    <div class="credit-limit-info">
+                        <div>Limite Mensal</div>
+                        <div style="font-size: 15px; font-weight: 800;" id="cartao-limite-total">R$ 400,00</div>
+                    </div>
+                </div>
+
+                <div class="credit-progress-track">
+                    <div id="cartao-barra-limite" class="credit-progress-fill" style="width: 0%;"></div>
+                </div>
+
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                    <div class="credit-status-badge" id="cartao-limite-restante">
+                        Disponível: R$ 400,00
+                    </div>
+                    <button onclick="abrirModalAjusteMetas()" style="background:rgba(255,255,255,0.2); border:none; color:#FFF; font-size:10px; font-weight:700; padding:4px 8px; border-radius:8px; cursor:pointer;">
+                        Ajustar Limite
+                    </button>
+                </div>
+            </div>
+
+            <!-- COMPRAS NO CARTÃO NESTE MÊS -->
+            <div class="card">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+                    <span class="budget-title">🛍️ Fatura Detalhada</span>
+                    <span style="font-size:11px; color:#6D28D9; font-weight:700;" id="cartao-qtd-itens">0 compras</span>
+                </div>
+
+                <div id="cartao-lista-gastos">
+                    <!-- Lista de despesas feitas no cartão -->
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ============================================== -->
+        <!-- ABA 4: CATEGORIAS & CONFIGURAÇÕES             -->
+        <!-- ============================================== -->
+        <section id="view-categorias" style="display: none;">
+            
+            <div class="card">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+                    <span class="budget-title">🏷️ Minhas Categorias</span>
+                    <button onclick="abrirModalNovaCategoria()" style="background:#FFE4E8; border:none; color:#E11D48; font-size:11px; font-weight:800; padding:6px 12px; border-radius:10px; cursor:pointer;">
+                        + Nova Categoria
+                    </button>
+                </div>
+
+                <p style="font-size:11.5px; color:#64748B; margin-bottom:14px;">
+                    Os gastos são separados automaticamente entre <strong>Mantimentos</strong> (para a meta de R$ 650) e <strong>Gerais</strong> (para a meta de R$ 250).
+                </p>
+
+                <div id="lista-todas-categorias" style="display:flex; flex-direction:column; gap:8px;">
+                    <!-- Preenchido via JS -->
+                </div>
+            </div>
+
+            <!-- AJUSTE RÁPIDO DE METAS -->
+            <div class="card">
+                <span class="budget-title" style="margin-bottom:12px;">⚙️ Ajustar Valores das Metas</span>
+                
+                <div class="settings-row">
+                    <div>
+                        <div class="settings-label">Meta Total Semanal</div>
+                        <div class="settings-desc">Distribuída nas duas categorias abaixo</div>
+                    </div>
+                    <input type="number" id="input-cfg-meta-semana" class="settings-input" value="900" onchange="salvarConfiguracoesDirect()">
+                </div>
+
+                <div class="settings-row">
+                    <div>
+                        <div class="settings-label">🛒 Mantimentos & Compras</div>
+                        <div class="settings-desc">Mercado, Sacolão, Açougue, Farmácia</div>
+                    </div>
+                    <input type="number" id="input-cfg-meta-mantimentos" class="settings-input" value="650" onchange="salvarConfiguracoesDirect()">
+                </div>
+
+                <div class="settings-row">
+                    <div>
+                        <div class="settings-label">🌸 Gastos Gerais da Semana</div>
+                        <div class="settings-desc">Uber, Casa, Lazer e outros</div>
+                    </div>
+                    <input type="number" id="input-cfg-meta-gerais" class="settings-input" value="250" onchange="salvarConfiguracoesDirect()">
+                </div>
+
+                <div class="settings-row">
+                    <div>
+                        <div class="settings-label">💳 Limite do Cartão Pessoal</div>
+                        <div class="settings-desc">Limite mensal para suas compras</div>
+                    </div>
+                    <input type="number" id="input-cfg-limite-cartao" class="settings-input" value="400" onchange="salvarConfiguracoesDirect()">
+                </div>
+
+                <button onclick="if (salvarConfiguracoesDirect() !== false) mostrarToast('Metas atualizadas com sucesso! 💕');" class="btn-submit-action" style="margin-top:14px;">
+                    Salvar Metas ✨
+                </button>
+            </div>
+
+            <!-- BACKUP / EXPORTAÇÃO -->
+            <div class="card" style="text-align: center;">
+                <div style="font-size:12px; font-weight:800; color:#1E293B; margin-bottom:6px;">
+                    💾 Backup dos Seus Dados
+                </div>
+                <p id="status-storage" style="font-size:11px; color:#64748B; margin-bottom:12px; line-height:1.5;"></p>
+
+                <button onclick="enviarBackupWhatsApp()" class="btn-submit-action" style="margin-bottom:8px;">
+                    📲 Enviar Backup pelo WhatsApp
+                </button>
+                <div style="display:flex; gap:8px; margin-bottom:8px;">
+                    <button onclick="copiarBackupTexto()" class="btn-icon-soft" style="flex:1; width:auto; font-size:11.5px; font-weight:700;">
+                        📋 Copiar Backup
+                    </button>
+                    <button onclick="exportarDadosJSON()" class="btn-icon-soft" style="flex:1; width:auto; font-size:11.5px; font-weight:700;">
+                        📥 Baixar Arquivo
+                    </button>
+                </div>
+
+                <div style="border-top:1px dashed #FECDD6; margin:12px 0 10px;"></div>
+                <div style="font-size:11.5px; font-weight:800; color:#1E293B; margin-bottom:6px;">♻️ Restaurar</div>
+                <div style="display:flex; gap:8px; margin-bottom:8px;">
+                    <button onclick="document.getElementById('import-file').click()" class="btn-icon-soft" style="flex:1; width:auto; font-size:11.5px; font-weight:700;">
+                        📤 De um Arquivo
+                    </button>
+                    <button onclick="document.getElementById('area-restaurar-texto').style.display='block'" class="btn-icon-soft" style="flex:1; width:auto; font-size:11.5px; font-weight:700;">
+                        📝 Colar Texto
+                    </button>
+                    <input type="file" id="import-file" accept=".json,application/json,text/plain" style="display:none;" onchange="importarDadosJSON(event)">
+                </div>
+                <div id="area-restaurar-texto" style="display:none; text-align:left;">
+                    <textarea id="texto-restaurar" rows="4" placeholder="Cole aqui a mensagem de backup que você enviou pelo WhatsApp (começa com FINANCAS_BACKUP:)" style="width:100%; font-size:11px; border:1px solid #FECDD6; border-radius:12px; padding:8px; font-family:inherit;"></textarea>
+                    <button onclick="restaurarDeTexto()" class="btn-submit-action" style="margin-top:8px;">Restaurar Agora</button>
+                </div>
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- BOTÃO FLUTUANTE (FAB) PARA NOVO GASTO -->
+    <button class="fab-btn" onclick="abrirModalGasto()" title="Adicionar Novo Gasto">
+        ＋
+    </button>
+
+    <!-- ============================================== -->
+    <!-- MODAL: LANÇAR NOVO GASTO                       -->
+    <!-- ============================================== -->
+    <div id="modal-gasto" class="modal-overlay" onclick="fecharModalOverlay(event, 'modal-gasto')">
+        <div class="modal-sheet">
+            <div class="modal-header">
+                <span class="modal-title">🌸 Novo Lançamento</span>
+                <button class="modal-close-btn" onclick="fecharModal('modal-gasto')">✕</button>
+            </div>
+
+            <!-- VALOR -->
+            <div class="form-group">
+                <label class="form-label">Valor do Gasto</label>
+                <div class="amount-input-box">
+                    <span class="amount-prefix">R$</span>
+                    <input type="number" step="0.01" id="form-valor" class="input-amount" placeholder="0,00" autofocus>
+                </div>
+            </div>
+
+            <!-- DATA -->
+            <div class="form-group">
+                <label class="form-label">Data</label>
+                <input type="date" id="form-data" class="input-text">
+            </div>
+
+            <!-- FORMA DE PAGAMENTO (SEMANA vs CARTÃO) -->
+            <div class="form-group">
+                <label class="form-label">Onde este gasto entra?</label>
+                <div class="payment-toggle">
+                    <button type="button" id="pay-opt-semana" class="pay-option active" onclick="selecionarOrigemGasto('semana')">
+                        <span>💵</span> Meta da Semana
+                    </button>
+                    <button type="button" id="pay-opt-cartao" class="pay-option card-type" onclick="selecionarOrigemGasto('cartao')">
+                        <span>💳</span> Cartão Pessoal
+                    </button>
+                </div>
+            </div>
+
+            <!-- CATEGORIA (CHIPS VISUAIS) -->
+            <div class="form-group">
+                <label class="form-label">Categoria</label>
+                <div id="modal-category-chips" class="category-chips-grid">
+                    <!-- Gerado dinamicamente via JS -->
+                </div>
+            </div>
+
+            <!-- DESCRIÇÃO -->
+            <div class="form-group">
+                <label class="form-label">Descrição (Opcional)</label>
+                <input type="text" id="form-desc" class="input-text" placeholder="Ex: Compras da semana, Almoço, Remédio...">
+            </div>
+
+            <button type="button" onclick="salvarNovoGasto()" class="btn-submit-action">
+                Salvar Gasto 💕
+            </button>
+        </div>
+    </div>
+
+    <!-- ============================================== -->
+    <!-- MODAL: AJUSTAR METAS (R$ 900, 650, 250, 400)  -->
+    <!-- ============================================== -->
+    <div id="modal-metas" class="modal-overlay" onclick="fecharModalOverlay(event, 'modal-metas')">
+        <div class="modal-sheet">
+            <div class="modal-header">
+                <span class="modal-title">⚙️ Ajustar Valores das Metas</span>
+                <button class="modal-close-btn" onclick="fecharModal('modal-metas')">✕</button>
+            </div>
+
+            <p style="font-size:12px; color:#64748B; margin-bottom:14px;">
+                Personalize as metas de acordo com o planejamento da sua família:
+            </p>
+
+            <div class="form-group">
+                <label class="form-label">🎯 Meta Total da Semana (R$)</label>
+                <input type="number" id="modal-cfg-total" class="input-text" placeholder="900">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">🛒 Meta de Mantimentos (Mercado, Carnes, Sacolão, Farmácia)</label>
+                <input type="number" id="modal-cfg-mant" class="input-text" placeholder="650">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">🌸 Meta de Gastos Gerais (Uber, Casa, Lazer, etc.)</label>
+                <input type="number" id="modal-cfg-gerais" class="input-text" placeholder="250">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">💳 Limite Mensal do Cartão Pessoal</label>
+                <input type="number" id="modal-cfg-cartao" class="input-text" placeholder="400">
+            </div>
+
+            <button type="button" onclick="salvarAjusteMetasModal()" class="btn-submit-action">
+                Confirmar Alterações ✨
+            </button>
+        </div>
+    </div>
+
+    <!-- ============================================== -->
+    <!-- MODAL: NOVA CATEGORIA                          -->
+    <!-- ============================================== -->
+    <div id="modal-nova-cat" class="modal-overlay" onclick="fecharModalOverlay(event, 'modal-nova-cat')">
+        <div class="modal-sheet">
+            <div class="modal-header">
+                <span class="modal-title">🏷️ Nova Categoria</span>
+                <button class="modal-close-btn" onclick="fecharModal('modal-nova-cat')">✕</button>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Nome da Categoria</label>
+                <input type="text" id="nova-cat-nome" class="input-text" placeholder="Ex: Pilates, Cabelo, Presentes...">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Ícone / Emoji</label>
+                <div style="display:flex; gap:8px;">
+                    <input type="text" id="nova-cat-icone" class="input-text" style="width:70px; text-align:center; font-size:20px;" value="✨">
+                    <div style="display:flex; gap:6px; flex-wrap:wrap; align-items:center;">
+                        <button type="button" class="btn-icon-soft" onclick="document.getElementById('nova-cat-icone').value='💅'">💅</button>
+                        <button type="button" class="btn-icon-soft" onclick="document.getElementById('nova-cat-icone').value='☕'">☕</button>
+                        <button type="button" class="btn-icon-soft" onclick="document.getElementById('nova-cat-icone').value='👶'">👶</button>
+                        <button type="button" class="btn-icon-soft" onclick="document.getElementById('nova-cat-icone').value='🛍️'">🛍️</button>
+                        <button type="button" class="btn-icon-soft" onclick="document.getElementById('nova-cat-icone').value='🐶'">🐶</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Pertence a qual grupo?</label>
+                <select id="nova-cat-grupo" class="input-text">
+                    <option value="gerais">🌸 Gastos Gerais (Meta R$ 250)</option>
+                    <option value="mantimentos">🛒 Mantimentos & Compras (Meta R$ 650)</option>
+                </select>
+            </div>
+
+            <button type="button" onclick="salvarNovaCategoria()" class="btn-submit-action">
+                Adicionar Categoria 💕
+            </button>
+        </div>
+    </div>
+
+    <!-- ============================================== -->
+    <!-- MODAL: AJUDA / COMO USAR NO CELULAR            -->
+    <!-- ============================================== -->
+    <div id="modal-ajuda" class="modal-overlay" onclick="fecharModalOverlay(event, 'modal-ajuda')">
+        <div class="modal-sheet">
+            <div class="modal-header">
+                <span class="modal-title">📱 Como Usar no Celular</span>
+                <button class="modal-close-btn" onclick="fecharModal('modal-ajuda')">✕</button>
+            </div>
+
+            <div style="font-size:13px; line-height:1.6; color:#334155;">
+                <p style="margin-bottom:12px;">
+                    Você pode salvar este painel diretamente na tela de início do celular da sua esposa como se fosse um <strong>aplicativo nativo</strong>!
+                </p>
+
+                <div style="background:var(--rose-50); border:1px solid #FECDD6; border-radius:14px; padding:12px; margin-bottom:12px;">
+                    <strong style="color:#E11D48;">📲 No iPhone (Safari):</strong>
+                    <ol style="margin-left:20px; margin-top:6px; font-size:12px;">
+                        <li>Abra este arquivo no Safari.</li>
+                        <li>Toque no botão de <strong>Compartilhar</strong> (ícone do quadrado com a seta para cima).</li>
+                        <li>Selecione <strong>"Adicionar à Tela de Início"</strong>.</li>
+                    </ol>
+                </div>
+
+                <div style="background:var(--lavender-50); border:1px solid #DDD6FE; border-radius:14px; padding:12px; margin-bottom:12px;">
+                    <strong style="color:#6D28D9;">🤖 No Android (Chrome):</strong>
+                    <ol style="margin-left:20px; margin-top:6px; font-size:12px;">
+                        <li>Abra este arquivo no Google Chrome.</li>
+                        <li>Toque nos <strong>três pontinhos</strong> no canto superior direito.</li>
+                        <li>Toque em <strong>"Adicionar à tela inicial"</strong> ou <strong>"Instalar aplicativo"</strong>.</li>
+                    </ol>
+                </div>
+
+                <p style="font-size:11.5px; color:#64748B;">
+                    💡 Dica: Você pode enviar este arquivo <code>.html</code> por WhatsApp ou email para ela abrir direto no celular!
+                </p>
+            </div>
+
+            <button type="button" onclick="fecharModal('modal-ajuda')" class="btn-submit-action" style="margin-top:16px;">
+                Entendi! ✨
+            </button>
+        </div>
+    </div>
+
+    <!-- ============================================== -->
+    <!-- LOGICA JAVASCRIPT DA APLICAÇÃO                 -->
+    <!-- ============================================== -->
+    <script>
+        // --- 1. BANCO DE DADOS & ESTADO INICIAL ---
+        const DB_KEY_EXPENSES = "financas_esposa_gastos_v2";
+        const DB_KEY_CONFIG = "financas_esposa_config_v2";
+        const DB_KEY_CATEGORIES = "financas_esposa_categorias_v2";
+
+        const DEFAULT_CONFIG = {
+            metaSemanaTotal: 900.00,
+            metaMantimentos: 650.00,
+            metaGerais: 250.00,
+            limiteCartao: 400.00
+        };
+
+        const DEFAULT_CATEGORIES = [
+            { id: "mercado", nome: "Mercado", icone: "🛒", grupo: "mantimentos" },
+            { id: "sacolao", nome: "Sacolão", icone: "🥬", grupo: "mantimentos" },
+            { id: "acougue", nome: "Açougue", icone: "🥩", grupo: "mantimentos" },
+            { id: "farmacia", nome: "Farmácia", icone: "💊", grupo: "mantimentos" },
+            { id: "uber", nome: "Uber / Carro", icone: "🚗", grupo: "gerais" },
+            { id: "casa", nome: "Casa & Utilidades", icone: "🏠", grupo: "gerais" },
+            { id: "diversao", nome: "Diversão & Lazer", icone: "🍿", grupo: "gerais" },
+            { id: "cuidados", nome: "Cuidados & Beleza", icone: "💖", grupo: "gerais" },
+            { id: "outros", nome: "Outros", icone: "✨", grupo: "gerais" }
+        ];
+
+        let config = loadConfig();
+        let categories = loadCategories();
+        let expenses = loadExpenses();
+
+        // Data da semana atual selecionada (inicia com hoje)
+        let currentWeekOffset = 0; // 0 = semana atual, -1 = anterior, +1 = próxima
+        let selectedOrigemGasto = "semana"; // "semana" ou "cartao"
+        let selectedCategoryGasto = "mercado";
+        let targetDayForAdd = null; // Quando clica no botão do dia específico
+
+        // --- 2. INICIALIZAÇÃO ---
+        window.addEventListener("DOMContentLoaded", () => {
+            // testa se o armazenamento funciona de verdade
+            try {
+                localStorage.setItem("__teste__", "1");
+                localStorage.removeItem("__teste__");
+            } catch (e) {
+                storageOK = false;
+                mostrarAvisoStorage();
+            }
+            pedirArmazenamentoPersistente();
+            recuperarDaCopiaReserva();
+            atualizarCabecalhoHoje();
+            renderCategoryChipsModal();
+            renderDiarioSemana();
+            renderAbaCartao();
+            renderAbaCategorias();
+            popularSelectMeses();
+            renderAbaMes();
+            sincronizarCamposConfiguracao();
+            atualizarStatusStorage();
+            verificarLembreteBackup();
+        });
+
+        // --- 3. STORAGE HELPERS ---
+        function loadConfig() {
+            try {
+                const saved = localStorage.getItem(DB_KEY_CONFIG);
+                return saved ? Object.assign({}, DEFAULT_CONFIG, JSON.parse(saved)) : DEFAULT_CONFIG;
+            } catch (e) {
+                return DEFAULT_CONFIG;
+            }
+        }
+
+        function loadCategories() {
+            try {
+                const saved = localStorage.getItem(DB_KEY_CATEGORIES);
+                return saved ? JSON.parse(saved) : DEFAULT_CATEGORIES;
+            } catch (e) {
+                return DEFAULT_CATEGORIES;
+            }
+        }
+
+        function loadExpenses() {
+            try {
+                const saved = localStorage.getItem(DB_KEY_EXPENSES);
+                return saved ? JSON.parse(saved) : [];
+            } catch (e) {
+                return [];
+            }
+        }
+
+        // Escrita segura: nunca quebra o app e avisa se não conseguiu gravar
+        let storageOK = true;
+        function safeSet(key, value) {
+            // cópia reserva no IndexedDB (segunda "gaveta" do navegador)
+            idbSet(key, value);
+            try {
+                localStorage.setItem(key, JSON.stringify(value));
+                // confirma que realmente gravou
+                if (localStorage.getItem(key) === null) throw new Error("not persisted");
+                localStorage.setItem("financas_ultimo_salvamento", String(Date.now()));
+                atualizarStatusStorage();
+                return true;
+            } catch (e) {
+                storageOK = false;
+                mostrarAvisoStorage();
+                atualizarStatusStorage();
+                return false;
+            }
+        }
+
+        // ---- Cópia reserva em IndexedDB ----
+        function idbOpen() {
+            return new Promise((resolve, reject) => {
+                try {
+                    const req = indexedDB.open("financas_esposa_db", 1);
+                    req.onupgradeneeded = () => req.result.createObjectStore("kv");
+                    req.onsuccess = () => resolve(req.result);
+                    req.onerror = () => reject(req.error);
+                } catch (e) { reject(e); }
+            });
+        }
+        function idbSet(key, value) {
+            idbOpen().then(db => {
+                const tx = db.transaction("kv", "readwrite");
+                tx.objectStore("kv").put(JSON.stringify(value), key);
+            }).catch(() => {});
+        }
+        function idbGet(key) {
+            return idbOpen().then(db => new Promise((resolve) => {
+                const r = db.transaction("kv").objectStore("kv").get(key);
+                r.onsuccess = () => resolve(r.result ? JSON.parse(r.result) : null);
+                r.onerror = () => resolve(null);
+            })).catch(() => null);
+        }
+
+        // Se o armazenamento principal veio vazio mas a cópia reserva tem dados, recupera
+        async function recuperarDaCopiaReserva() {
+            let temPrincipal = false;
+            try { temPrincipal = localStorage.getItem(DB_KEY_EXPENSES) !== null; } catch (e) {}
+            if (temPrincipal) return;
+            const exp = await idbGet(DB_KEY_EXPENSES);
+            if (!exp || !exp.length) return;
+            expenses = exp;
+            const cfg = await idbGet(DB_KEY_CONFIG);
+            const cats = await idbGet(DB_KEY_CATEGORIES);
+            if (cfg) config = Object.assign({}, DEFAULT_CONFIG, cfg);
+            if (cats) categories = cats;
+            saveConfig(); saveCategories(); saveExpenses();
+            renderTudo();
+            mostrarToast("Dados recuperados da cópia reserva! 💕");
+        }
+
+        function renderTudo() {
+            renderDiarioSemana();
+            renderAbaCartao();
+            renderAbaCategorias();
+            renderCategoryChipsModal();
+            renderAbaMes();
+            sincronizarCamposConfiguracao();
+        }
+
+        function atualizarStatusStorage() {
+            const el = document.getElementById("status-storage");
+            if (!el) return;
+            let ts = null, bk = null;
+            try {
+                ts = localStorage.getItem("financas_ultimo_salvamento");
+                bk = localStorage.getItem("financas_ultimo_backup");
+            } catch (e) {}
+            const fmt = (t) => new Date(parseInt(t)).toLocaleString("pt-BR", { day:"2-digit", month:"2-digit", hour:"2-digit", minute:"2-digit" });
+            if (!storageOK) {
+                el.innerHTML = "⚠️ <strong>Este navegador não está guardando os dados.</strong> Envie o backup abaixo agora.";
+            } else {
+                el.innerHTML = "✅ Último salvamento no aparelho: <strong>" + (ts ? fmt(ts) : "—") + "</strong><br>" +
+                    "📲 Último backup enviado: <strong>" + (bk ? fmt(bk) : "nunca") + "</strong>";
+            }
+        }
+
+        // Lembrete: mais de 7 dias sem backup e já existem gastos
+        function verificarLembreteBackup() {
+            if (!expenses.length || document.getElementById("aviso-backup")) return;
+            let bk = 0;
+            try { bk = parseInt(localStorage.getItem("financas_ultimo_backup") || "0"); } catch (e) {}
+            if (Date.now() - bk < 7 * 24 * 3600 * 1000) return;
+            const div = document.createElement("div");
+            div.id = "aviso-backup";
+            div.style.cssText = "position:sticky;top:0;z-index:9998;background:#FFF7ED;color:#9A3412;border-bottom:2px solid #FDBA74;padding:10px 14px;font-size:12.5px;font-weight:700;text-align:center;";
+            div.innerHTML = '🛟 Faz mais de 7 dias sem backup. <button onclick="enviarBackupWhatsApp()" style="margin-left:6px;background:#E11D48;color:#fff;border:none;border-radius:10px;padding:6px 10px;font-weight:800;font-size:12px;">Enviar agora</button>';
+            document.body.insertBefore(div, document.body.firstChild);
+        }
+
+        function mostrarAvisoStorage() {
+            if (document.getElementById("aviso-storage")) return;
+            const div = document.createElement("div");
+            div.id = "aviso-storage";
+            div.style.cssText = "position:sticky;top:0;z-index:9999;background:#FEF2F2;color:#B91C1C;border-bottom:2px solid #FCA5A5;padding:10px 14px;font-size:12.5px;font-weight:700;line-height:1.4;text-align:center;";
+            div.innerHTML = "⚠️ Este navegador não está conseguindo guardar os dados. Abra o arquivo direto no Chrome/Safari (não pelo WhatsApp ou e-mail) e adicione à tela inicial. Enquanto isso, use <u>Baixar Backup</u> para não perder nada.";
+            document.body.insertBefore(div, document.body.firstChild);
+        }
+
+        function saveConfig() { return safeSet(DB_KEY_CONFIG, config); }
+        function saveCategories() { return safeSet(DB_KEY_CATEGORIES, categories); }
+        function saveExpenses() { return safeSet(DB_KEY_EXPENSES, expenses); }
+
+        // Pede ao navegador para NÃO apagar os dados automaticamente
+        async function pedirArmazenamentoPersistente() {
+            try {
+                if (navigator.storage && navigator.storage.persist) {
+                    await navigator.storage.persist();
+                }
+            } catch (e) {}
+        }
+
+        // --- 4. FORMATADORES DE MOEDA E DATA ---
+        function formatMoney(value) {
+            const num = parseFloat(value) || 0;
+            return num.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+        }
+
+        function toISODate(d) {
+            const year = d.getFullYear();
+            const month = String(d.getMonth() + 1).padStart(2, '0');
+            const day = String(d.getDate()).padStart(2, '0');
+            return `${year}-${month}-${day}`;
+        }
+
+        function getMonday(date) {
+            const d = new Date(date);
+            const day = d.getDay();
+            const diff = d.getDate() - day + (day === 0 ? -6 : 1);
+            d.setDate(diff);
+            d.setHours(0, 0, 0, 0);
+            return d;
+        }
+
+        function getWeekDays(offset = 0) {
+            const today = new Date();
+            const monday = getMonday(today);
+            monday.setDate(monday.getDate() + (offset * 7));
+
+            const days = [];
+            const dayNames = ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado', 'Domingo'];
+            const dayShorts = ['SEG', 'TER', 'QUA', 'QUI', 'SEX', 'SÁB', 'DOM'];
+
+            for (let i = 0; i < 7; i++) {
+                const cur = new Date(monday);
+                cur.setDate(monday.getDate() + i);
+                days.push({
+                    date: cur,
+                    iso: toISODate(cur),
+                    name: dayNames[i],
+                    short: dayShorts[i],
+                    num: cur.getDate()
+                });
+            }
+            return days;
+        }
+
+        function atualizarCabecalhoHoje() {
+            const hoje = new Date();
+            const meses = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro'];
+            const diasSemana = ['Domingo', 'Segunda-feira', 'Terça-feira', 'Quarta-feira', 'Quinta-feira', 'Sexta-feira', 'Sábado'];
+            
+            const textoHoje = `${diasSemana[hoje.getDay()]}, ${hoje.getDate()} de ${meses[hoje.getMonth()]}`;
+            const el = document.getElementById("label-data-hoje");
+            if (el) el.innerText = textoHoje;
+        }
+
+        // --- 5. NAVEGAÇÃO DE SEMANA & CÁLCULOS ---
+        function mudarSemana(delta) {
+            currentWeekOffset += delta;
+            renderDiarioSemana();
+        }
+
+        function voltarSemanaAtual() {
+            currentWeekOffset = 0;
+            renderDiarioSemana();
+        }
+
+        function renderDiarioSemana() {
+            const weekDays = getWeekDays(currentWeekOffset);
+            const monday = weekDays[0].date;
+            const sunday = weekDays[6].date;
+            const hojeIso = toISODate(new Date());
+
+            const mesesCurto = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'];
+            const labelPeriodo = `${String(monday.getDate()).padStart(2, '0')} ${mesesCurto[monday.getMonth()]} - ${String(sunday.getDate()).padStart(2, '0')} ${mesesCurto[sunday.getMonth()]}`;
+            document.getElementById("label-semana-periodo").innerText = labelPeriodo;
+
+            const badgeAtual = document.getElementById("badge-semana-atual");
+            if (currentWeekOffset === 0) {
+                badgeAtual.style.display = "inline-block";
+                badgeAtual.innerText = "Semana Atual ✨";
+            } else if (currentWeekOffset === -1) {
+                badgeAtual.style.display = "inline-block";
+                badgeAtual.innerText = "Semana Anterior";
+            } else if (currentWeekOffset === 1) {
+                badgeAtual.style.display = "inline-block";
+                badgeAtual.innerText = "Próxima Semana";
+            } else {
+                badgeAtual.style.display = "none";
+            }
+
+            // Filtrar gastos da semana selecionada que são do tipo 'semana' (dinheiro/débito semanal)
+            const semanaIsoDates = weekDays.map(d => d.iso);
+            const gastosSemana = expenses.filter(e => semanaIsoDates.includes(e.data) && e.origem === 'semana');
+
+            // Calcular totais
+            let totalGastoSemana = 0;
+            let totalMantimentos = 0;
+            let totalGerais = 0;
+
+            gastosSemana.forEach(e => {
+                const v = parseFloat(e.valor) || 0;
+                totalGastoSemana += v;
+                const catObj = categories.find(c => c.id === e.categoria);
+                const grupo = catObj ? catObj.grupo : 'gerais';
+                if (grupo === 'mantimentos') {
+                    totalMantimentos += v;
+                } else {
+                    totalGerais += v;
+                }
+            });
+
+            // Atualizar valores do Hero Card
+            document.getElementById("semana-total-gasto").innerText = formatMoney(totalGastoSemana);
+            document.getElementById("semana-meta-total").innerText = `Meta: ${formatMoney(config.metaSemanaTotal)}`;
+
+            const pctTotal = config.metaSemanaTotal > 0 ? Math.min(100, Math.round((totalGastoSemana / config.metaSemanaTotal) * 100)) : 0;
+            document.getElementById("semana-porcentagem").innerText = `${pctTotal}%`;
+
+            const barraTotal = document.getElementById("semana-barra-progresso");
+            barraTotal.style.width = `${pctTotal}%`;
+            barraTotal.className = "progress-fill" + (totalGastoSemana > config.metaSemanaTotal ? " over" : (pctTotal > 85 ? " warning" : ""));
+
+            // Alerta de Saldo / Sobra para próxima semana
+            const saldoSemana = config.metaSemanaTotal - totalGastoSemana;
+            const statusPill = document.getElementById("semana-status-pill");
+            if (saldoSemana >= 0) {
+                statusPill.className = "status-pill good";
+                statusPill.innerHTML = `🎉 Você ainda tem <strong>${formatMoney(saldoSemana)}</strong> para gastar nesta semana!`;
+            } else {
+                statusPill.className = "status-pill over";
+                statusPill.innerHTML = `⚠️ Atenção: A meta semanal foi ultrapassada em <strong>${formatMoney(Math.abs(saldoSemana))}</strong>.`;
+            }
+
+            // Atualizar Sub-metas (Mantimentos vs Gerais)
+            document.getElementById("mant-gasto").innerText = formatMoney(totalMantimentos);
+            document.getElementById("mant-meta-label").innerText = `Meta: ${formatMoney(config.metaMantimentos)}`;
+            const pctMant = config.metaMantimentos > 0 ? Math.min(100, Math.round((totalMantimentos / config.metaMantimentos) * 100)) : 0;
+            document.getElementById("mant-barra").style.width = `${pctMant}%`;
+            const saldoMant = config.metaMantimentos - totalMantimentos;
+            const elSaldoMant = document.getElementById("mant-saldo");
+            if (saldoMant >= 0) {
+                elSaldoMant.innerText = `Resta ${formatMoney(saldoMant)}`;
+                elSaldoMant.style.color = "#065F46";
+            } else {
+                elSaldoMant.innerText = `Passou ${formatMoney(Math.abs(saldoMant))}`;
+                elSaldoMant.style.color = "#991B1B";
+            }
+
+            document.getElementById("gerais-gasto").innerText = formatMoney(totalGerais);
+            document.getElementById("gerais-meta-label").innerText = `Meta: ${formatMoney(config.metaGerais)}`;
+            const pctGerais = config.metaGerais > 0 ? Math.min(100, Math.round((totalGerais / config.metaGerais) * 100)) : 0;
+            document.getElementById("gerais-barra").style.width = `${pctGerais}%`;
+            const saldoGerais = config.metaGerais - totalGerais;
+            const elSaldoGerais = document.getElementById("gerais-saldo");
+            if (saldoGerais >= 0) {
+                elSaldoGerais.innerText = `Resta ${formatMoney(saldoGerais)}`;
+                elSaldoGerais.style.color = "#065F46";
+            } else {
+                elSaldoGerais.innerText = `Passou ${formatMoney(Math.abs(saldoGerais))}`;
+                elSaldoGerais.style.color = "#991B1B";
+            }
+
+            // Renderizar acordeons dos 7 dias da semana
+            const containerDias = document.getElementById("container-dias-semana");
+            containerDias.innerHTML = "";
+
+            weekDays.forEach(day => {
+                const isHoje = day.iso === hojeIso;
+                const gastosDoDia = expenses.filter(e => e.data === day.iso);
+                const totalDia = gastosDoDia.reduce((acc, cur) => acc + (parseFloat(cur.valor) || 0), 0);
+
+                const cardDay = document.createElement("div");
+                cardDay.className = `day-accordion ${isHoje ? 'today open' : ''}`;
+                cardDay.id = `day-box-${day.iso}`;
+
+                let listaGastosHtml = "";
+                if (gastosDoDia.length === 0) {
+                    listaGastosHtml = `<div class="empty-day-msg">Nenhum gasto anotado neste dia 💕</div>`;
+                } else {
+                    listaGastosHtml = gastosDoDia.map(g => {
+                        const cat = categories.find(c => c.id === g.categoria) || { nome: g.categoria, icone: "✨" };
+                        const isCartao = g.origem === 'cartao';
+                        return `
+                            <div class="expense-item">
+                                <div class="expense-left">
+                                    <div class="expense-cat-badge">${cat.icone}</div>
+                                    <div class="expense-details">
+                                        <div class="expense-desc">${g.descricao || cat.nome}</div>
+                                        <div class="expense-sub">
+                                            <span>${cat.nome}</span>
+                                            ${isCartao ? '<span class="badge-cartao">💳 Cartão</span>' : ''}
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="expense-right">
+                                    <div class="expense-val" style="${isCartao ? 'color:#6D28D9' : ''}">${formatMoney(g.valor)}</div>
+                                    <button class="btn-delete-expense" onclick="excluirGasto('${g.id}')" title="Excluir">✕</button>
+                                </div>
+                            </div>
+                        `;
+                    }).join("");
+                }
+
+                cardDay.innerHTML = `
+                    <div class="day-header" onclick="toggleAccordion('day-box-${day.iso}')">
+                        <div class="day-info">
+                            <div class="day-circle ${isHoje ? 'today-circle' : ''}">
+                                <span class="day-circle-dow">${day.short}</span>
+                                <span class="day-circle-num">${day.num}</span>
+                            </div>
+                            <div>
+                                <div class="day-name">
+                                    ${day.name}
+                                    ${isHoje ? '<span class="today-badge">Hoje ✨</span>' : ''}
+                                </div>
+                                <div class="day-meta-text">
+                                    ${gastosDoDia.length} ${gastosDoDia.length === 1 ? 'gasto' : 'gastos'}
+                                </div>
+                            </div>
+                        </div>
+                        <div class="day-total-box">
+                            <div class="day-total-amt">${totalDia > 0 ? formatMoney(totalDia) : 'R$ 0,00'}</div>
+                            <span class="day-chevron">▼</span>
+                        </div>
+                    </div>
+                    <div class="day-body">
+                        ${listaGastosHtml}
+                        <button type="button" class="btn-add-to-day" onclick="abrirModalGastoParaDia('${day.iso}')">
+                            ＋ Anotar gasto em ${day.name}
+                        </button>
+                    </div>
+                `;
+
+                containerDias.appendChild(cardDay);
+            });
+        }
+
+        function toggleAccordion(id) {
+            const el = document.getElementById(id);
+            if (el) {
+                el.classList.toggle("open");
+            }
+        }
+
+        // --- 6. ABA CARTÃO DE CRÉDITO PESSOAL ---
+        function renderAbaCartao() {
+            const agora = new Date();
+            const anoMesAtual = `${agora.getFullYear()}-${String(agora.getMonth() + 1).padStart(2, '0')}`;
+
+            // Gastos do cartão no mês atual
+            const gastosCartaoMes = expenses.filter(e => e.origem === 'cartao' && e.data.startsWith(anoMesAtual));
+            const totalGastoCartao = gastosCartaoMes.reduce((acc, cur) => acc + (parseFloat(cur.valor) || 0), 0);
+
+            document.getElementById("cartao-fatura-atual").innerText = formatMoney(totalGastoCartao);
+            document.getElementById("cartao-limite-total").innerText = formatMoney(config.limiteCartao);
+
+            const limiteRestante = config.limiteCartao - totalGastoCartao;
+            const elRestante = document.getElementById("cartao-limite-restante");
+            if (limiteRestante >= 0) {
+                elRestante.innerText = `Disponível: ${formatMoney(limiteRestante)}`;
+                elRestante.style.color = "#FFFFFF";
+            } else {
+                elRestante.innerText = `Estourou: ${formatMoney(Math.abs(limiteRestante))}`;
+                elRestante.style.color = "#FCA5A5";
+            }
+
+            const pctCartao = config.limiteCartao > 0 ? Math.min(100, Math.round((totalGastoCartao / config.limiteCartao) * 100)) : 0;
+            document.getElementById("cartao-barra-limite").style.width = `${pctCartao}%`;
+            document.getElementById("cartao-qtd-itens").innerText = `${gastosCartaoMes.length} ${gastosCartaoMes.length === 1 ? 'compra' : 'compras'}`;
+
+            const container = document.getElementById("cartao-lista-gastos");
+            if (gastosCartaoMes.length === 0) {
+                container.innerHTML = `<div class="empty-day-msg">Nenhuma compra no cartão cadastrada este mês 💕</div>`;
+                return;
+            }
+
+            // Ordenar pelas mais recentes
+            gastosCartaoMes.sort((a, b) => new Date(b.data) - new Date(a.data));
+
+            container.innerHTML = gastosCartaoMes.map(g => {
+                const cat = categories.find(c => c.id === g.categoria) || { nome: g.categoria, icone: "✨" };
+                const partesData = g.data.split('-');
+                const dataFormatada = `${partesData[2]}/${partesData[1]}`;
+                return `
+                    <div class="expense-item">
+                        <div class="expense-left">
+                            <div class="expense-cat-badge">${cat.icone}</div>
+                            <div class="expense-details">
+                                <div class="expense-desc">${g.descricao || cat.nome}</div>
+                                <div class="expense-sub">${cat.nome} • ${dataFormatada}</div>
+                            </div>
+                        </div>
+                        <div class="expense-right">
+                            <div class="expense-val" style="color:#6D28D9;">${formatMoney(g.valor)}</div>
+                            <button class="btn-delete-expense" onclick="excluirGasto('${g.id}')">✕</button>
+                        </div>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        // --- 7. ABA MÊS ---
+        function popularSelectMeses() {
+            const select = document.getElementById("select-mes-ano");
+            select.innerHTML = "";
+            const mesesNomes = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro'];
+            const agora = new Date();
+
+            for (let i = -2; i <= 2; i++) {
+                const d = new Date(agora.getFullYear(), agora.getMonth() + i, 1);
+                const valor = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
+                const label = `${mesesNomes[d.getMonth()]} / ${d.getFullYear()}`;
+                const opt = document.createElement("option");
+                opt.value = valor;
+                opt.innerText = label;
+                if (i === 0) opt.selected = true;
+                select.appendChild(opt);
+            }
+        }
+
+        function mudarMesFiltro() {
+            renderAbaMes();
+        }
+
+        function renderAbaMes() {
+            const select = document.getElementById("select-mes-ano");
+            const mesAno = select ? select.value : `${new Date().getFullYear()}-${String(new Date().getMonth() + 1).padStart(2, '0')}`;
+
+            const gastosDoMes = expenses.filter(e => e.data.startsWith(mesAno));
+            const totalMes = gastosDoMes.reduce((acc, cur) => acc + (parseFloat(cur.valor) || 0), 0);
+            const totalCartaoMes = gastosDoMes.filter(e => e.origem === 'cartao').reduce((acc, cur) => acc + (parseFloat(cur.valor) || 0), 0);
+
+            document.getElementById("mes-total-gasto").innerText = formatMoney(totalMes);
+            document.getElementById("mes-qtd-lancamentos").innerText = `${gastosDoMes.length} lançamentos`;
+            document.getElementById("mes-cartao-gasto").innerText = formatMoney(totalCartaoMes);
+
+            // Gastos por categoria
+            const rankingBox = document.getElementById("mes-ranking-categorias");
+            if (gastosDoMes.length === 0) {
+                rankingBox.innerHTML = `<div class="empty-day-msg">Nenhum gasto registrado neste mês 💕</div>`;
+            } else {
+                const catTotals = {};
+                gastosDoMes.forEach(g => {
+                    catTotals[g.categoria] = (catTotals[g.categoria] || 0) + (parseFloat(g.valor) || 0);
+                });
+
+                const sortedCats = Object.keys(catTotals).sort((a, b) => catTotals[b] - catTotals[a]);
+
+                rankingBox.innerHTML = sortedCats.map(catId => {
+                    const catObj = categories.find(c => c.id === catId) || { nome: catId, icone: "✨" };
+                    const val = catTotals[catId];
+                    const pct = totalMes > 0 ? Math.round((val / totalMes) * 100) : 0;
+                    return `
+                        <div class="cat-bar-row">
+                            <div class="cat-bar-name">
+                                <span>${catObj.icone}</span>
+                                <span>${catObj.nome}</span>
+                            </div>
+                            <div class="cat-bar-container">
+                                <div class="cat-bar-fill" style="width: ${pct}%;"></div>
+                            </div>
+                            <div class="cat-bar-val">${formatMoney(val)}</div>
+                        </div>
+                    `;
+                }).join("");
+            }
+
+            // Semanas do Mês
+            const containerSemanas = document.getElementById("mes-lista-semanas");
+            containerSemanas.innerHTML = "";
+
+            const [ano, mes] = mesAno.split('-').map(Number);
+            const primeiroDia = new Date(ano, mes - 1, 1);
+            const ultimoDia = new Date(ano, mes, 0);
+
+            let cursor = new Date(primeiroDia);
+            let numSemana = 1;
+
+            while (cursor <= ultimoDia) {
+                const seg = getMonday(cursor);
+                const dom = new Date(seg);
+                dom.setDate(seg.getDate() + 6);
+
+                const segIso = toISODate(seg);
+                const domIso = toISODate(dom);
+
+                const gastosDestaSemana = gastosDoMes.filter(e => e.data >= segIso && e.data <= domIso && e.origem === 'semana');
+                const totalDestaSemana = gastosDestaSemana.reduce((acc, cur) => acc + (parseFloat(cur.valor) || 0), 0);
+
+                const item = document.createElement("div");
+                item.style.cssText = "display:flex; justify-content:space-between; align-items:center; padding:10px 12px; background:var(--rose-50); border-radius:12px; font-size:12px;";
+                item.innerHTML = `
+                    <div>
+                        <div style="font-weight:800; color:#1E293B;">Semana ${numSemana}</div>
+                        <div style="font-size:10px; color:#94A3B8;">${seg.getDate()} a ${dom.getDate()} de ${mesAno.split('-')[1]}</div>
+                    </div>
+                    <div style="text-align:right;">
+                        <div style="font-weight:800; color:#E11D48;">${formatMoney(totalDestaSemana)}</div>
+                        <div style="font-size:9.5px; color:${totalDestaSemana > config.metaSemanaTotal ? '#EF4444' : '#059669'}; font-weight:700;">
+                            ${totalDestaSemana > config.metaSemanaTotal ? 'Excedeu meta' : 'Dentro da meta'}
+                        </div>
+                    </div>
+                `;
+                containerSemanas.appendChild(item);
+
+                // Avança para a próxima semana
+                cursor.setDate(cursor.getDate() + 7);
+                numSemana++;
+                if (numSemana > 5) break;
+            }
+        }
+
+        // --- 8. ABA CATEGORIAS ---
+        function renderAbaCategorias() {
+            const container = document.getElementById("lista-todas-categorias");
+            container.innerHTML = categories.map(c => `
+                <div style="display:flex; justify-content:space-between; align-items:center; padding:10px 12px; background:#FFFFFF; border:1px solid #FECDD6; border-radius:14px;">
+                    <div style="display:flex; align-items:center; gap:10px;">
+                        <div style="width:34px; height:34px; border-radius:10px; background:var(--rose-50); display:flex; align-items:center; justify-content:center; font-size:18px;">
+                            ${c.icone}
+                        </div>
+                        <div>
+                            <div style="font-size:13px; font-weight:700; color:#1E293B;">${c.nome}</div>
+                            <div style="font-size:10px; font-weight:600; color:${c.grupo === 'mantimentos' ? '#E11D48' : '#7C3AED'};">
+                                ${c.grupo === 'mantimentos' ? '🛒 Mantimentos (Meta R$ 650)' : '🌸 Geral (Meta R$ 250)'}
+                            </div>
+                        </div>
+                    </div>
+                    <button onclick="removerCategoria('${c.id}')" style="border:none; background:transparent; color:#CBD5E1; font-size:14px; cursor:pointer; padding:6px;" title="Remover">✕</button>
+                </div>
+            `).join("");
+        }
+
+        function removerCategoria(id) {
+            if (categories.length <= 3) {
+                alert("Mantenha ao menos algumas categorias cadastradas!");
+                return;
+            }
+            if (confirm("Deseja mesmo remover esta categoria?")) {
+                categories = categories.filter(c => c.id !== id);
+                saveCategories();
+                renderAbaCategorias();
+                renderCategoryChipsModal();
+                renderDiarioSemana();
+                mostrarToast("Categoria removida ✨");
+            }
+        }
+
+        function abrirModalNovaCategoria() {
+            document.getElementById("nova-cat-nome").value = "";
+            document.getElementById("nova-cat-icone").value = "✨";
+            abrirModal("modal-nova-cat");
+        }
+
+        function salvarNovaCategoria() {
+            const nome = document.getElementById("nova-cat-nome").value.trim();
+            const icone = document.getElementById("nova-cat-icone").value.trim() || "✨";
+            const grupo = document.getElementById("nova-cat-grupo").value;
+
+            if (!nome) {
+                alert("Por favor, digite o nome da categoria!");
+                return;
+            }
+
+            const id = 'cat_' + Date.now();
+            categories.push({ id, nome, icone, grupo });
+            saveCategories();
+            fecharModal("modal-nova-cat");
+            renderAbaCategorias();
+            renderCategoryChipsModal();
+            mostrarToast("Categoria criada com carinho 💕");
+        }
+
+        // --- 9. MODAL & CADASTRO DE GASTOS ---
+        function renderCategoryChipsModal() {
+            const container = document.getElementById("modal-category-chips");
+            container.innerHTML = categories.map(c => `
+                <div class="cat-chip ${c.id === selectedCategoryGasto ? 'selected' : ''}" onclick="selecionarCategoriaModal('${c.id}')">
+                    <span class="chip-icon">${c.icone}</span>
+                    <span>${c.nome}</span>
+                </div>
+            `).join("");
+        }
+
+        function selecionarCategoriaModal(id) {
+            selectedCategoryGasto = id;
+            renderCategoryChipsModal();
+        }
+
+        function selecionarOrigemGasto(tipo) {
+            selectedOrigemGasto = tipo;
+            const optSemana = document.getElementById("pay-opt-semana");
+            const optCartao = document.getElementById("pay-opt-cartao");
+
+            if (tipo === 'semana') {
+                optSemana.classList.add("active");
+                optCartao.classList.remove("active");
+            } else {
+                optCartao.classList.add("active");
+                optSemana.classList.remove("active");
+            }
+        }
+
+        function abrirModalGasto() {
+            targetDayForAdd = null;
+            document.getElementById("form-valor").value = "";
+            document.getElementById("form-desc").value = "";
+            document.getElementById("form-data").value = toISODate(new Date());
+            selecionarOrigemGasto("semana");
+            selecionarCategoriaModal(categories[0] ? categories[0].id : "mercado");
+            abrirModal("modal-gasto");
+            setTimeout(() => document.getElementById("form-valor").focus(), 200);
+        }
+
+        function abrirModalGastoParaDia(isoDate) {
+            abrirModalGasto();
+            document.getElementById("form-data").value = isoDate;
+        }
+
+        function salvarNovoGasto() {
+            const valorInput = document.getElementById("form-valor").value;
+            const valor = parseFloat(String(valorInput).replace(",", "."));
+            const data = document.getElementById("form-data").value;
+            const desc = document.getElementById("form-desc").value.trim();
+
+            if (!valor || valor <= 0 || isNaN(valor)) {
+                alert("Por favor, digite um valor válido maior que zero!");
+                return;
+            }
+
+            if (!data) {
+                alert("Por favor, selecione uma data!");
+                return;
+            }
+
+            const novoGasto = {
+                id: 'exp_' + Date.now(),
+                valor: valor,
+                data: data,
+                categoria: selectedCategoryGasto,
+                origem: selectedOrigemGasto,
+                descricao: desc
+            };
+
+            expenses.unshift(novoGasto);
+            const gravou = saveExpenses();
+
+            fecharModal("modal-gasto");
+            renderDiarioSemana();
+            renderAbaCartao();
+            renderAbaMes();
+            mostrarToast(gravou ? "Gasto salvo com sucesso! 💕" : "⚠️ Não consegui gravar no aparelho. Faça um backup!");
+        }
+
+        function excluirGasto(id) {
+            if (confirm("Deseja apagar este lançamento?")) {
+                expenses = expenses.filter(e => e.id !== id);
+                saveExpenses();
+                renderDiarioSemana();
+                renderAbaCartao();
+                renderAbaMes();
+                mostrarToast("Lançamento excluído!");
+            }
+        }
+
+        // --- 10. AJUSTE DE METAS (R$ 900, 650, 250, 400) ---
+        function sincronizarCamposConfiguracao() {
+            document.getElementById("input-cfg-meta-semana").value = config.metaSemanaTotal;
+            document.getElementById("input-cfg-meta-mantimentos").value = config.metaMantimentos;
+            document.getElementById("input-cfg-meta-gerais").value = config.metaGerais;
+            document.getElementById("input-cfg-limite-cartao").value = config.limiteCartao;
+        }
+
+        // aceita vírgula decimal (teclado BR) e valor 0; se vazio/inválido mantém o atual
+        function numOr(raw, fallback) {
+            const n = parseFloat(String(raw).replace(",", "."));
+            return isNaN(n) ? fallback : n;
+        }
+
+        function salvarConfiguracoesDirect() {
+            const total = numOr(document.getElementById("input-cfg-meta-semana").value, config.metaSemanaTotal);
+            const mant = numOr(document.getElementById("input-cfg-meta-mantimentos").value, config.metaMantimentos);
+            const gerais = numOr(document.getElementById("input-cfg-meta-gerais").value, config.metaGerais);
+            const cartao = numOr(document.getElementById("input-cfg-limite-cartao").value, config.limiteCartao);
+
+            config.metaSemanaTotal = total;
+            config.metaMantimentos = mant;
+            config.metaGerais = gerais;
+            config.limiteCartao = cartao;
+
+            const ok = saveConfig();
+            renderDiarioSemana();
+            renderAbaCartao();
+            renderAbaMes();
+            return ok;
+        }
+
+        function abrirModalAjusteMetas() {
+            document.getElementById("modal-cfg-total").value = config.metaSemanaTotal;
+            document.getElementById("modal-cfg-mant").value = config.metaMantimentos;
+            document.getElementById("modal-cfg-gerais").value = config.metaGerais;
+            document.getElementById("modal-cfg-cartao").value = config.limiteCartao;
+            abrirModal("modal-metas");
+        }
+
+        function salvarAjusteMetasModal() {
+            const total = numOr(document.getElementById("modal-cfg-total").value, config.metaSemanaTotal);
+            const mant = numOr(document.getElementById("modal-cfg-mant").value, config.metaMantimentos);
+            const gerais = numOr(document.getElementById("modal-cfg-gerais").value, config.metaGerais);
+            const cartao = numOr(document.getElementById("modal-cfg-cartao").value, config.limiteCartao);
+
+            config.metaSemanaTotal = total;
+            config.metaMantimentos = mant;
+            config.metaGerais = gerais;
+            config.limiteCartao = cartao;
+
+            saveConfig();
+            sincronizarCamposConfiguracao();
+            fecharModal("modal-metas");
+            renderDiarioSemana();
+            renderAbaCartao();
+            renderAbaMes();
+            mostrarToast("Metas ajustadas com sucesso! ✨");
+        }
+
+        // --- 11. CONTROLE DE MODAIS ---
+        function abrirModal(id) {
+            const modal = document.getElementById(id);
+            if (modal) modal.classList.add("active");
+        }
+
+        function fecharModal(id) {
+            const modal = document.getElementById(id);
+            if (modal) modal.classList.remove("active");
+        }
+
+        function fecharModalOverlay(e, id) {
+            if (e.target.id === id) {
+                fecharModal(id);
+            }
+        }
+
+        function abrirModalAjuda() {
+            abrirModal("modal-ajuda");
+        }
+
+        // --- 12. TROCA DE ABAS ---
+        function trocarAba(aba) {
+            const views = ['semana', 'mes', 'cartao', 'categorias'];
+            views.forEach(v => {
+                const el = document.getElementById(`view-${v}`);
+                if (el) el.style.display = v === aba ? 'block' : 'none';
+            });
+
+            const buttons = document.querySelectorAll('.nav-tab-btn');
+            buttons.forEach((btn, idx) => {
+                if (views[idx] === aba) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+
+            if (aba === 'mes') renderAbaMes();
+            if (aba === 'cartao') renderAbaCartao();
+            if (aba === 'categorias') renderAbaCategorias();
+            if (aba === 'semana') renderDiarioSemana();
+        }
+
+        // --- 13. WHATSAPP SHARE ---
+        function compartilharWhatsApp() {
+            const weekDays = getWeekDays(currentWeekOffset);
+            const labelPeriodo = document.getElementById("label-semana-periodo").innerText;
+            const totalGasto = document.getElementById("semana-total-gasto").innerText;
+            const mantGasto = document.getElementById("mant-gasto").innerText;
+            const geraisGasto = document.getElementById("gerais-gasto").innerText;
+            const statusMsg = document.getElementById("semana-status-pill").innerText;
+
+            let texto = `🌸 *Meu Resumo Financeiro da Semana* 🌸%0A`;
+            texto += `📅 *Período:* ${labelPeriodo}%0A%0A`;
+            texto += `🛒 *Mantimentos (Mercado/Farmácia):* ${mantGasto} (Meta: ${formatMoney(config.metaMantimentos)})%0A`;
+            texto += `🌸 *Gastos Gerais:* ${geraisGasto} (Meta: ${formatMoney(config.metaGerais)})%0A`;
+            texto += `💰 *Total Semanal:* ${totalGasto} de ${formatMoney(config.metaSemanaTotal)}%0A%0A`;
+            texto += `${statusMsg}%0A%0A`;
+            texto += `_Organizado com amor no Meu Caderno de Finanças 💕_`;
+
+            window.open(`https://api.whatsapp.com/send?text=${texto}`, '_blank');
+        }
+
+        // --- 14. TOAST NOTIFICAÇÃO ---
+        function mostrarToast(mensagem) {
+            const toast = document.getElementById("toast");
+            toast.innerText = mensagem;
+            toast.classList.add("show");
+            setTimeout(() => {
+                toast.classList.remove("show");
+            }, 2500);
+        }
+
+        // --- 15. BACKUP & RESTAURAÇÃO ---
+        function montarBackup() {
+            return { app: "financas_esposa", versao: 2, config, categories, expenses, exportDate: new Date().toISOString() };
+        }
+
+        function backupParaTexto() {
+            const json = JSON.stringify(montarBackup());
+            const b64 = btoa(unescape(encodeURIComponent(json)));
+            return "FINANCAS_BACKUP:" + b64;
+        }
+
+        function textoParaBackup(txt) {
+            txt = String(txt).trim();
+            const i = txt.indexOf("FINANCAS_BACKUP:");
+            if (i >= 0) {
+                const b64 = txt.slice(i + 16).replace(/\s+/g, "");
+                return JSON.parse(decodeURIComponent(escape(atob(b64))));
+            }
+            return JSON.parse(txt); // aceita também o JSON puro
+        }
+
+        function marcarBackupFeito() {
+            try { localStorage.setItem("financas_ultimo_backup", String(Date.now())); } catch (e) {}
+            const av = document.getElementById("aviso-backup");
+            if (av) av.remove();
+            atualizarStatusStorage();
+        }
+
+        function criarArquivoBackup() {
+            const nome = `financas_backup_${toISODate(new Date())}.json`;
+            const blob = new Blob([JSON.stringify(montarBackup(), null, 2)], { type: "application/json" });
+            return { nome, blob };
+        }
+
+        // Botão principal: abre a folha de compartilhamento (WhatsApp aparece na lista)
+        async function enviarBackupWhatsApp() {
+            const { nome, blob } = criarArquivoBackup();
+            const texto = "Backup do Caderno de Finanças 💕 (" + new Date().toLocaleDateString("pt-BR") + ")";
+            try {
+                const file = new File([blob], nome, { type: "application/json" });
+                if (navigator.canShare && navigator.canShare({ files: [file] })) {
+                    await navigator.share({ files: [file], title: "Backup Finanças", text: texto });
+                    marcarBackupFeito();
+                    mostrarToast("Backup enviado! 💕");
+                    return;
+                }
+            } catch (e) {
+                if (e && e.name === "AbortError") return; // ela cancelou
+            }
+            // Plano B: copia o backup como texto e abre o WhatsApp para colar
+            const ok = await copiarParaAreaTransferencia(backupParaTexto());
+            if (ok) {
+                marcarBackupFeito();
+                alert("Backup copiado! O WhatsApp vai abrir: escolha o seu próprio contato (ou um grupo só seu), COLE a mensagem e envie.");
+                window.open("https://api.whatsapp.com/send", "_blank");
+            } else {
+                alert("Não consegui copiar automaticamente. Use o botão 'Baixar Arquivo' e envie o arquivo pelo WhatsApp.");
+            }
+        }
+
+        async function copiarParaAreaTransferencia(txt) {
+            try {
+                await navigator.clipboard.writeText(txt);
+                return true;
+            } catch (e) {
+                try {
+                    const ta = document.createElement("textarea");
+                    ta.value = txt;
+                    ta.style.cssText = "position:fixed;opacity:0;";
+                    document.body.appendChild(ta);
+                    ta.select();
+                    const ok = document.execCommand("copy");
+                    ta.remove();
+                    return ok;
+                } catch (e2) { return false; }
+            }
+        }
+
+        async function copiarBackupTexto() {
+            const ok = await copiarParaAreaTransferencia(backupParaTexto());
+            if (ok) {
+                marcarBackupFeito();
+                mostrarToast("Backup copiado! Cole no WhatsApp 💕");
+            } else {
+                alert("Não consegui copiar. Use 'Baixar Arquivo'.");
+            }
+        }
+
+        async function exportarDadosJSON() {
+            const { nome, blob } = criarArquivoBackup();
+            try {
+                const file = new File([blob], nome, { type: "application/json" });
+                if (navigator.canShare && navigator.canShare({ files: [file] })) {
+                    await navigator.share({ files: [file], title: "Backup Finanças" });
+                    marcarBackupFeito();
+                    return;
+                }
+            } catch (e) {
+                if (e && e.name === "AbortError") return;
+            }
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = nome;
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            setTimeout(() => URL.revokeObjectURL(url), 2000);
+            marcarBackupFeito();
+        }
+
+        function aplicarBackup(data) {
+            if (!data || !Array.isArray(data.expenses)) throw new Error("backup inválido");
+            const qtd = data.expenses.length;
+            if (!confirm("Restaurar este backup? Isso substitui os dados atuais do aparelho (" + qtd + " gastos no backup).")) return;
+            if (data.config) config = Object.assign({}, DEFAULT_CONFIG, data.config);
+            if (Array.isArray(data.categories) && data.categories.length) categories = data.categories;
+            expenses = data.expenses;
+            saveConfig(); saveCategories(); saveExpenses();
+            renderTudo();
+            mostrarToast("Dados restaurados com sucesso! 💕");
+        }
+
+        function importarDadosJSON(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                try {
+                    aplicarBackup(textoParaBackup(e.target.result));
+                } catch (err) {
+                    alert("Arquivo de backup inválido.");
+                }
+                event.target.value = "";
+            };
+            reader.readAsText(file);
+        }
+
+        function restaurarDeTexto() {
+            const txt = document.getElementById("texto-restaurar").value;
+            try {
+                aplicarBackup(textoParaBackup(txt));
+                document.getElementById("texto-restaurar").value = "";
+                document.getElementById("area-restaurar-texto").style.display = "none";
+            } catch (err) {
+                alert("Não consegui ler esse texto. Cole a mensagem completa do backup (começa com FINANCAS_BACKUP:).");
+            }
+        }
+    </script>
+</body>
+</html>
